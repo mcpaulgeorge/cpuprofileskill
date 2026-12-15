@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+pd_affinity_reports/
+.DS_Store
